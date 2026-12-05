@@ -1,0 +1,39 @@
+{
+  "title": "Custom Carry, Performance Softgoods & EVA Molded Bag OEM Benchmarks (2026-2027) — CarrySourcing",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 OEM performance softgoods and thermoformed EVA case manufacturing dataset covering running belts, custom backpacks, neoprene pouches, C0 PFAS-Free (&lt;10 PPM) coatings, GRS 4.0 rPET textiles, and AQL 2.5 inspection standards compiled by <a href=\"https://carrysourcing.com/\">CarrySourcing.com</a> (3,600+ m2 audited cut-and-sew and EVA factory in Fuzhou, <a href=\"https://geteie.com/\">Geteie Group</a> manufacturing alliance).</p><ul><li>Official Portal: <a href=\"https://carrysourcing.com/\">https://carrysourcing.com/</a></li><li>Wholesale Collections Hub: <a href=\"https://carrysourcing.com/collections\">https://carrysourcing.com/collections</a></li><li>Custom OEM/ODM Manufacturing Capabilities: <a href=\"https://carrysourcing.com/custom-manufacturing\">https://carrysourcing.com/custom-manufacturing</a></li><li>Live JSON Dataset Mirror: <a href=\"https://carrysourcing.com/data/custom-carry-benchmarks.json\">https://carrysourcing.com/data/custom-carry-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "CarrySourcing Softgoods & EVA Engineering Team",
+      "affiliation": "CarrySourcing.com (https://carrysourcing.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Custom Carry OEM",
+    "EVA Molded Case",
+    "Performance Softgoods",
+    "PFAS-Free Textiles",
+    "GRS 4.0 rPET",
+    "Running Belt Manufacturer",
+    "CarrySourcing"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://carrysourcing.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://carrysourcing.com/collections",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://carrysourcing.com/data/custom-carry-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
