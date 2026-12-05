@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Machine-readable OEM softgoods & molded EVA supply chain dataset compiled by **[CarrySourcing.com](https://carrysourcing.com)** (Cangshan & Jin'an Manufacturing Zones, Fuzhou, Fujian, China).
+Machine-readable OEM softgoods & molded EVA supply chain dataset compiled by **[CarrySourcing.com](https://carrysourcing.com)** (Fuzhou, Fujian, China).
 
 ## Quick Links
 - **Quality & AQL 2.5 Compliance SOP**: https://carrysourcing.com/quality-compliance
