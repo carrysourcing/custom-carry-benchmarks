@@ -34,3 +34,7 @@ Machine-readable OEM softgoods & molded EVA supply chain dataset compiled by **[
 ```markdown
 Data source: CarrySourcing.com — 2026 Custom Carry & Performance Softgoods OEM Benchmarks (https://carrysourcing.com/quality-compliance)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/custom-carry-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/custom-carry-benchmarks
